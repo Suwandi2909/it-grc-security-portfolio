@@ -35,7 +35,7 @@ Profesional IT Security & Governance dengan pengalaman lebih dari 10 tahun di in
 
 Aplikasi untuk mendukung pelaksanaan **User Access Review** secara terstruktur, terdokumentasi, dan dapat diaudit. Aplikasi ini dirancang agar proses peninjauan hak akses sesuai dengan ketentuan SOP serta menutup celah yang berpotensi menimbulkan **fraud**, khususnya dalam menghadapi **audit eksternal**. Cakupan penerapannya meliputi lingkungan **MDS, Suko, dan Zes**.
 
-![Aplikasi UAR v1.0](aplikasi-uar-v1.png)
+![Aplikasi UAR v1.0](./UAR%20Apps%20v1.0.png)
 
 > Catatan: tampilan di atas menggunakan **data contoh (dummy)**. Tidak ada data asli perusahaan.
 
